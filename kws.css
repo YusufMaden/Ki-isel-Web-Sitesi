@@ -1,0 +1,670 @@
+
+/* GENEL AYARLAR */
+* { /* Bütün HTML elemanlarını seçer */
+    margin: 0; /* Dış boşlukları sıfırlar */
+    padding: 0; /* İç boşlukları sıfırlar */
+    box-sizing: border-box; /* Boyut hesaplamasını düzenler */
+}
+
+/* RENK DEĞİŞKENLERİ */
+:root { /* Genel renkleri tanımlar */
+    --bg: #0b1020; /* Ana arka plan rengini belirler */
+    --card: #121b30; /* Kart arka plan rengini belirler */
+    --green: #63e6be; /* Turkuaz rengini belirler */
+    --white: #f1f5ff; /* Ana yazı rengini belirler */
+    --gray: #929db5; /* Açıklama rengini belirler */
+    --border: #202b42; /* Kenarlık rengini belirler */
+}
+
+/* SAYFA AYARLARI */
+html { /* HTML elemanını seçer */
+    scroll-behavior: smooth; /* Yumuşak kaydırma sağlar */
+}
+
+/* BODY AYARLARI */
+body { /* Sayfanın gövdesini seçer */
+    background: var(--bg); /* Koyu arka plan uygular */
+    color: var(--white); /* Yazı rengini ayarlar */
+    font-family: Arial, sans-serif; /* Yazı tipini belirler */
+    line-height: 1.6; /* Satır aralığını ayarlar */
+}
+
+/* ORTAK KAPSAYICI */
+.container { /* Ortak içerik alanını seçer */
+    width: 90%; /* Ekranın yüzde 90'ını kullanır */
+    max-width: 1100px; /* Maksimum genişliği belirler */
+    margin: auto; /* İçeriği ortalar */
+}
+
+/* ÜST MENÜ */
+.header { /* Header alanını seçer */
+    background: rgba(11, 16, 32, 0.96); /* Koyu arka plan verir */
+    border-bottom: 1px solid var(--border); /* Alt çizgi ekler */
+    position: sticky; /* Menü üstte kalır */
+    top: 0; /* Üst konumunu belirler */
+    z-index: 100; /* Menü katmanını öne alır */
+}
+
+/* NAVBAR */
+.navbar { /* Menü kapsayıcısını seçer */
+    min-height: 65px; /* Minimum yüksekliği belirler */
+    display: flex; /* Flex düzenini açar */
+    align-items: center; /* Elemanları dikey ortalar */
+    justify-content: space-between; /* Elemanları iki yana dağıtır */
+    gap: 20px; /* Elemanlar arasına boşluk ekler */
+}
+
+/* LOGO */
+.logo { /* Logo bağlantısını seçer */
+    display: flex; /* Logo alanını düzenler */
+    align-items: center; /* Logoyu dikey ortalar */
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+}
+
+/* LOGO JPG GÖRSELİ */
+.logo img { /* Logo görselini seçer */
+    width: 43px; /* Logo genişliğini belirler */
+    height: 43px; /* Logo yüksekliğini belirler */
+    object-fit: contain; /* Görsel oranını korur */
+    display: block; /* Görseli blok yapar */
+    border-radius: 4px; /* Köşeleri hafif yuvarlatır */
+}
+
+/* MENÜ LİSTESİ */
+.nav-links { /* Menü listesini seçer */
+    display: flex; /* Menüleri yan yana dizer */
+    list-style: none; /* Liste işaretlerini kaldırır */
+    gap: 23px; /* Menü bağlantıları arasına boşluk koyar */
+}
+
+/* MENÜ BAĞLANTILARI */
+.nav-links a { /* Menü bağlantılarını seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    font-size: 12px; /* Yazı boyutunu ayarlar */
+    transition: 0.3s; /* Geçiş efekti ekler */
+}
+
+/* MENÜ HOVER */
+.nav-links a:hover { /* Fare menüye gelince çalışır */
+    color: var(--green); /* Yazıyı turkuaz yapar */
+}
+
+/* İLETİŞİM MENÜ BUTONU */
+.nav-button { /* İletişim bağlantısını seçer */
+    color: var(--green); /* Yazıyı turkuaz yapar */
+    border: 1px solid var(--green); /* Kenarlık ekler */
+    padding: 8px 13px; /* İç boşluk ekler */
+    border-radius: 6px; /* Köşeleri yuvarlatır */
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+}
+
+/* ANA SAYFA */
+.hero { /* Tanıtım bölümünü seçer */
+    display: grid; /* Grid düzenini açar */
+    grid-template-columns: 1.2fr 0.8fr; /* İki sütun oluşturur */
+    align-items: center; /* Elemanları dikey ortalar */
+    gap: 60px; /* Sütunlar arasına boşluk koyar */
+    padding-top: 85px; /* Üst boşluk ekler */
+    padding-bottom: 75px; /* Alt boşluk ekler */
+}
+
+/* KÜÇÜK BAŞLIKLAR */
+.eyebrow { /* Bölüm etiketlerini seçer */
+    color: var(--green); /* Yazıyı turkuaz yapar */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+    letter-spacing: 2px; /* Harf aralığını ayarlar */
+    font-weight: bold; /* Yazıyı kalınlaştırır */
+    margin-bottom: 14px; /* Alt boşluk ekler */
+}
+
+/* ANA SAYFA BAŞLIĞI */
+.hero h1 { /* Ana başlığı seçer */
+    font-size: 58px; /* Başlık boyutunu ayarlar */
+    line-height: 1.05; /* Satır yüksekliğini ayarlar */
+    margin-bottom: 20px; /* Alt boşluk ekler */
+}
+
+/* ANA SAYFA RENKLİ YAZI */
+.hero h1 span { /* Yusuf yazısını seçer */
+    color: var(--green); /* Turkuaz renk verir */
+}
+
+/* ANA SAYFA AÇIKLAMASI */
+.hero-description { /* Tanıtım metnini seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 13px; /* Yazı boyutunu ayarlar */
+    max-width: 450px; /* Metin genişliğini sınırlar */
+    margin-bottom: 24px; /* Alt boşluk ekler */
+}
+
+/* ANA SAYFA BUTONLARI */
+.hero-buttons { /* Buton kapsayıcısını seçer */
+    display: flex; /* Butonları yan yana dizer */
+    gap: 12px; /* Butonlar arasına boşluk koyar */
+}
+
+/* ORTAK BUTON */
+.button { /* Butonları seçer */
+    display: inline-block; /* Buton görünümü verir */
+    padding: 10px 16px; /* İç boşluk ekler */
+    border-radius: 6px; /* Köşeleri yuvarlatır */
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+    font-weight: bold; /* Yazıyı kalınlaştırır */
+    border: none; /* Varsayılan kenarlığı kaldırır */
+    cursor: pointer; /* Fare imlecini değiştirir */
+    transition: 0.3s; /* Geçiş efekti ekler */
+}
+
+/* BİRİNCİL BUTON */
+.button-primary { /* Ana butonu seçer */
+    background: var(--green); /* Turkuaz arka plan verir */
+    color: #07131a; /* Koyu yazı rengi verir */
+}
+
+/* İKİNCİL BUTON */
+.button-secondary { /* İkinci butonu seçer */
+    background: var(--card); /* Kart rengini uygular */
+    color: var(--white); /* Beyaz yazı verir */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+}
+
+/* BUTON HOVER */
+.button:hover { /* Fare butona gelince çalışır */
+    transform: translateY(-3px); /* Butonu yukarı taşır */
+}
+
+/* PROFİL KARTI */
+.profile-card { /* Profil kartını seçer */
+    background: linear-gradient(145deg, #102d35, #101a30); /* Geçişli arka plan verir */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 14px; /* Köşeleri yuvarlatır */
+    min-height: 300px; /* Minimum yüksekliği belirler */
+    padding: 22px; /* İç boşluk ekler */
+    display: flex; /* Flex düzenini açar */
+    flex-direction: column; /* Elemanları alt alta dizer */
+    justify-content: space-between; /* Elemanları dağıtır */
+}
+
+/* PROFİL ÜST VE ALT YAZILARI */
+.profile-top, .profile-bottom { /* Profil bilgi satırlarını seçer */
+    display: flex; /* Yazıları yan yana dizer */
+    justify-content: space-between; /* Yazıları dağıtır */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+}
+
+/* PROFİL HARFİ ALANI */
+.profile-avatar { /* Profil avatarını seçer */
+    width: 150px; /* Genişliği ayarlar */
+    height: 150px; /* Yüksekliği ayarlar */
+    border: 1px dashed #315c60; /* Kesikli kenarlık ekler */
+    border-radius: 50%; /* Daire oluşturur */
+    margin: 20px auto; /* Alanı ortalar */
+    display: flex; /* Flex düzenini açar */
+    align-items: center; /* Harfi dikey ortalar */
+    justify-content: center; /* Harfi yatay ortalar */
+}
+
+/* PROFİL HARFİ */
+.profile-avatar span { /* Y harfini seçer */
+    font-size: 65px; /* Harf boyutunu ayarlar */
+    color: var(--green); /* Harfi turkuaz yapar */
+    font-weight: bold; /* Harfi kalınlaştırır */
+}
+
+/* ARA BİLGİ SATIRI */
+.intro-line { /* Ara bilgi alanını seçer */
+    display: flex; /* Yazıları yan yana dizer */
+    justify-content: space-between; /* Yazıları dağıtır */
+    border-top: 1px solid var(--border); /* Üst çizgi ekler */
+    padding-top: 15px; /* Üst boşluk ekler */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+}
+
+/* TÜM BÖLÜMLER */
+.section { /* Bölüm alanlarını seçer */
+    padding-top: 55px; /* Üst boşluk ekler */
+    padding-bottom: 35px; /* Alt boşluk ekler */
+    scroll-margin-top: 85px; /* Menü bağlantı boşluğunu ayarlar */
+}
+
+/* BÖLÜM BAŞLIKLARI */
+.section h2 { /* Bölüm başlıklarını seçer */
+    font-size: 29px; /* Başlık boyutunu ayarlar */
+    margin-bottom: 22px; /* Alt boşluk ekler */
+}
+
+/* HAKKIMDA KARTLARI */
+.about-grid { /* Hakkımda kartlarını seçer */
+    display: grid; /* Grid düzenini açar */
+    grid-template-columns: 1fr 1fr; /* İki sütun oluşturur */
+    gap: 18px; /* Kartlar arasına boşluk koyar */
+}
+
+/* BİLGİ KARTLARI */
+.info-card { /* Bilgi kartlarını seçer */
+    background: var(--card); /* Kart arka planını ayarlar */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 10px; /* Köşeleri yuvarlatır */
+    padding: 22px; /* İç boşluk ekler */
+}
+
+/* KART SİMGELERİ */
+.card-icon { /* Kart simgelerini seçer */
+    color: var(--green); /* Simge rengini ayarlar */
+    font-size: 20px; /* Simge boyutunu ayarlar */
+}
+
+/* BİLGİ KARTI BAŞLIKLARI */
+.info-card h3 { /* Kart başlıklarını seçer */
+    font-size: 15px; /* Yazı boyutunu ayarlar */
+    margin: 10px 0; /* Dikey boşluk ekler */
+}
+
+/* BİLGİ KARTI AÇIKLAMALARI */
+.info-card p { /* Kart açıklamalarını seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 12px; /* Yazı boyutunu ayarlar */
+}
+
+/* EĞİTİM KARTI */
+.education-card { /* Eğitim alanını seçer */
+    background: var(--card); /* Arka plan rengini ayarlar */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 10px; /* Köşeleri yuvarlatır */
+    padding: 23px; /* İç boşluk ekler */
+    display: grid; /* Grid düzenini açar */
+    grid-template-columns: repeat(3, 1fr); /* Üç sütun oluşturur */
+    gap: 25px; /* Sütunlar arasına boşluk koyar */
+}
+
+/* EĞİTİM ETİKETLERİ */
+.small-label { /* Küçük etiketleri seçer */
+    color: var(--green); /* Etiket rengini ayarlar */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+}
+
+/* EĞİTİM BAŞLIKLARI */
+.education-card h3 { /* Eğitim başlıklarını seçer */
+    font-size: 14px; /* Yazı boyutunu ayarlar */
+    margin: 8px 0; /* Dikey boşluk ekler */
+}
+
+/* EĞİTİM AÇIKLAMALARI */
+.education-card p { /* Eğitim açıklamalarını seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+}
+
+/* YETENEK KARTLARI */
+.skills-grid { /* Yetenek kartlarını seçer */
+    display: grid; /* Grid düzenini açar */
+    grid-template-columns: repeat(6, 1fr); /* Altı sütun oluşturur */
+    gap: 12px; /* Kartlar arasına boşluk koyar */
+}
+
+/* YETENEK KARTI */
+.skill-card { /* Teknoloji kartını seçer */
+    background: var(--card); /* Arka plan rengini ayarlar */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 9px; /* Köşeleri yuvarlatır */
+    padding: 15px 10px; /* İç boşluk ekler */
+    text-align: left; /* Yazıları sola hizalar */
+    transition: 0.3s; /* Geçiş efekti ekler */
+}
+
+/* YETENEK KARTI HOVER */
+.skill-card:hover { /* Fare kartın üzerine gelince çalışır */
+    border-color: var(--green); /* Kenarlığı turkuaz yapar */
+    transform: translateY(-3px); /* Kartı yukarı taşır */
+}
+
+/* YETENEK SİMGESİ */
+.skill-card span { /* Simge yazısını seçer */
+    color: var(--green); /* Simge rengini ayarlar */
+    font-size: 13px; /* Simge boyutunu ayarlar */
+    font-weight: bold; /* Yazıyı kalınlaştırır */
+}
+
+/* YETENEK BAŞLIĞI */
+.skill-card h3 { /* Teknoloji adını seçer */
+    font-size: 12px; /* Yazı boyutunu ayarlar */
+    margin-top: 12px; /* Üst boşluk ekler */
+}
+
+/* YETENEK AÇIKLAMASI */
+.skill-card p { /* Teknoloji açıklamasını seçer */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+    color: var(--gray); /* Yazı rengini ayarlar */
+}
+
+/* PROJE AÇIKLAMASI */
+.section-description { /* Proje açıklamasını seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 12px; /* Yazı boyutunu ayarlar */
+    margin-top: -15px; /* Üst boşluğu azaltır */
+    margin-bottom: 20px; /* Alt boşluk ekler */
+}
+
+/* PROJE KARTLARI */
+.projects-grid { /* Proje kartlarını seçer */
+    display: grid; /* Grid düzenini açar */
+    grid-template-columns: repeat(2, 1fr); /* İki sütun oluşturur */
+    gap: 18px; /* Kartlar arasına boşluk koyar */
+}
+
+/* PROJE KARTI */
+.project-card { /* Proje kartını seçer */
+    background: var(--card); /* Kart arka planını ayarlar */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 10px; /* Köşeleri yuvarlatır */
+    overflow: hidden; /* Taşan içeriği gizler */
+    transition: 0.3s; /* Geçiş efekti ekler */
+}
+
+/* PROJE KARTI HOVER */
+.project-card:hover { /* Fare kartın üzerine gelince çalışır */
+    transform: translateY(-5px); /* Kartı yukarı taşır */
+    border-color: var(--green); /* Kenarlığı turkuaz yapar */
+}
+
+/* PROJE ÖNİZLEME ALANI */
+.project-preview { /* Proje görsel alanını seçer */
+    height: 135px; /* Alanın yüksekliğini belirler */
+    padding: 15px; /* İç boşluk ekler */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+    font-weight: bold; /* Yazıyı kalınlaştırır */
+}
+
+/* PROJE RENKLERİ */
+.green-preview { /* Birinci proje görselini seçer */
+    background: #103a35; /* Yeşil arka plan verir */
+}
+
+/* MOR PROJE GÖRSELİ */
+.purple-preview { /* İkinci proje görselini seçer */
+    background: #292044; /* Mor arka plan verir */
+}
+
+/* MAVİ PROJE GÖRSELİ */
+.blue-preview { /* Üçüncü proje görselini seçer */
+    background: #17314b; /* Mavi arka plan verir */
+}
+
+/* TURUNCU PROJE GÖRSELİ */
+.orange-preview { /* Dördüncü proje görselini seçer */
+    background: #38252d; /* Koyu turuncu arka plan verir */
+}
+
+/* PROJE ÖNİZLEME ÇİZGİLERİ */
+.preview-lines { /* Çizgileri kapsar */
+    margin-top: 20px; /* Üst boşluk ekler */
+    display: grid; /* Grid düzenini açar */
+    gap: 9px; /* Çizgiler arasına boşluk koyar */
+}
+
+/* TEK TEK ÇİZGİLER */
+.preview-lines i { /* Çizgi elemanlarını seçer */
+    display: block; /* Blok görünümü verir */
+    height: 5px; /* Çizgi yüksekliğini ayarlar */
+    width: 75%; /* Çizgi genişliğini ayarlar */
+    background: var(--green); /* Çizgi rengini ayarlar */
+    border-radius: 5px; /* Çizgileri yuvarlatır */
+}
+
+/* PROJE BİLGİ ALANI */
+.project-info { /* Proje bilgilerini seçer */
+    padding: 17px; /* İç boşluk ekler */
+}
+
+/* PROJE BAŞLIĞI */
+.project-info h3 { /* Proje adını seçer */
+    font-size: 14px; /* Yazı boyutunu ayarlar */
+    margin-bottom: 7px; /* Alt boşluk ekler */
+}
+
+/* PROJE AÇIKLAMASI */
+.project-info p { /* Proje açıklamasını seçer */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+    color: var(--gray); /* Yazı rengini ayarlar */
+}
+
+/* PROJE TEKNOLOJİLERİ */
+.project-info span { /* Teknoloji bilgisini seçer */
+    display: inline-block; /* Etiketi blok biçiminde gösterir */
+    margin-top: 12px; /* Üst boşluk ekler */
+    color: var(--green); /* Yazıyı turkuaz yapar */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+}
+
+/* SERTİFİKA KARTI */
+.certificate-card { /* Sertifika kartını seçer */
+    background: var(--card); /* Arka plan rengini ayarlar */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 9px; /* Köşeleri yuvarlatır */
+    padding: 20px; /* İç boşluk ekler */
+    display: flex; /* Elemanları yan yana dizer */
+    align-items: center; /* Elemanları dikey ortalar */
+    gap: 15px; /* Elemanlar arasına boşluk koyar */
+}
+
+/* SERTİFİKA SİMGESİ */
+.certificate-card > span:first-child { /* İlk simgeyi seçer */
+    color: var(--green); /* Simge rengini ayarlar */
+    font-size: 25px; /* Simge boyutunu ayarlar */
+}
+
+/* SERTİFİKA BAŞLIĞI */
+.certificate-card h3 { /* Sertifika adını seçer */
+    font-size: 13px; /* Yazı boyutunu ayarlar */
+}
+
+/* SERTİFİKA AÇIKLAMASI */
+.certificate-card p { /* Sertifika açıklamasını seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+}
+
+/* SERTİFİKA TARİHİ */
+.certificate-date { /* Tarih alanını seçer */
+    margin-left: auto; /* Tarihi sağa iter */
+    color: var(--green); /* Yazı rengini ayarlar */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+}
+
+/* İLETİŞİM ALANI */
+.contact-grid { /* İletişim alanlarını seçer */
+    display: grid; /* Grid düzenini açar */
+    grid-template-columns: 0.8fr 1.2fr; /* İki sütun oluşturur */
+    gap: 20px; /* Sütunlar arasına boşluk koyar */
+}
+
+/* İLETİŞİM AÇIKLAMASI */
+.contact-info > p { /* Sol açıklamayı seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 12px; /* Yazı boyutunu ayarlar */
+    margin-bottom: 18px; /* Alt boşluk ekler */
+}
+
+/* İLETİŞİM KARTI */
+.contact-card { /* İletişim kartlarını seçer */
+    background: var(--card); /* Arka plan rengini ayarlar */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 9px; /* Köşeleri yuvarlatır */
+    padding: 15px; /* İç boşluk ekler */
+    display: flex; /* Elemanları yan yana dizer */
+    align-items: center; /* Elemanları dikey ortalar */
+    gap: 15px; /* Elemanlar arasına boşluk koyar */
+    margin-bottom: 12px; /* Alt boşluk ekler */
+}
+
+/* İLETİŞİM SİMGESİ */
+.contact-card > span { /* İletişim simgesini seçer */
+    color: var(--green); /* Simge rengini ayarlar */
+    font-size: 20px; /* Simge boyutunu ayarlar */
+}
+
+/* İLETİŞİM BAŞLIĞI */
+.contact-card h3 { /* Kart başlığını seçer */
+    font-size: 12px; /* Yazı boyutunu ayarlar */
+}
+
+/* İLETİŞİM AÇIKLAMA METNİ */
+.contact-card p { /* Kart açıklamasını seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+}
+
+/* İLETİŞİM FORMU */
+.contact-form { /* Form alanını seçer */
+    background: var(--card); /* Arka plan rengini ayarlar */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 10px; /* Köşeleri yuvarlatır */
+    padding: 22px; /* İç boşluk ekler */
+}
+
+/* FORM BAŞLIĞI */
+.contact-form h3 { /* Form başlığını seçer */
+    font-size: 17px; /* Yazı boyutunu ayarlar */
+    margin-bottom: 5px; /* Alt boşluk ekler */
+}
+
+/* FORM AÇIKLAMASI */
+.contact-form > p { /* Form açıklamasını seçer */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+    margin-bottom: 18px; /* Alt boşluk ekler */
+}
+
+/* FORM ETİKETLERİ */
+.contact-form label { /* Form etiketlerini seçer */
+    display: block; /* Etiketi ayrı satıra alır */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+    margin-bottom: 6px; /* Alt boşluk ekler */
+}
+
+/* FORM İKİLİ ALANLARI */
+.form-row { /* İsim ve e-posta alanlarını seçer */
+    display: grid; /* Grid düzenini açar */
+    grid-template-columns: 1fr 1fr; /* İki sütun oluşturur */
+    gap: 12px; /* Alanlar arasına boşluk koyar */
+}
+
+/* FORM GİRİŞ ALANLARI */
+.contact-form input, .contact-form textarea { /* Form girişlerini seçer */
+    width: 100%; /* Genişliği doldurur */
+    background: #0c1427; /* Koyu arka plan verir */
+    border: 1px solid var(--border); /* Kenarlık ekler */
+    border-radius: 6px; /* Köşeleri yuvarlatır */
+    padding: 12px; /* İç boşluk ekler */
+    color: var(--white); /* Yazı rengini ayarlar */
+    font-family: Arial, sans-serif; /* Yazı tipini belirler */
+    font-size: 11px; /* Yazı boyutunu ayarlar */
+    margin-bottom: 14px; /* Alt boşluk ekler */
+    outline: none; /* Dış çizgiyi kaldırır */
+}
+
+/* FORM ALANINA TIKLANDIĞINDA */
+.contact-form input:focus, .contact-form textarea:focus { /* Aktif alanları seçer */
+    border-color: var(--green); /* Kenarlığı turkuaz yapar */
+}
+
+/* MESAJ ALANI */
+.contact-form textarea { /* Mesaj alanını seçer */
+    resize: vertical; /* Yalnızca yüksekliğin değişmesini sağlar */
+}
+
+/* FOOTER */
+.footer { /* Alt bilgi alanını seçer */
+    border-top: 1px solid var(--border); /* Üst çizgi ekler */
+    padding-top: 25px; /* Üst boşluk ekler */
+    padding-bottom: 25px; /* Alt boşluk ekler */
+    display: flex; /* Yazıları yan yana dizer */
+    justify-content: space-between; /* Yazıları iki yana dağıtır */
+    color: var(--gray); /* Yazı rengini ayarlar */
+    font-size: 10px; /* Yazı boyutunu ayarlar */
+}
+
+/* TABLET UYUMLULUĞU */
+@media (max-width: 768px) { /* Ekran 768 pikselden küçükse çalışır */
+    .nav-links { /* Menü listesini seçer */
+        gap: 10px; /* Menü boşluklarını azaltır */
+    }
+
+    .nav-links a { /* Menü bağlantılarını seçer */
+        font-size: 10px; /* Menü yazılarını küçültür */
+    }
+
+    .hero { /* Ana sayfayı seçer */
+        grid-template-columns: 1fr; /* Tek sütuna geçer */
+        gap: 35px; /* Alanlar arasına boşluk koyar */
+    }
+
+    .hero h1 { /* Ana başlığı seçer */
+        font-size: 45px; /* Başlığı küçültür */
+    }
+
+    .profile-card { /* Profil kartını seçer */
+        max-width: 450px; /* Maksimum genişliği sınırlar */
+        width: 100%; /* Kapsayıcı genişliğini kullanır */
+        margin: auto; /* Kartı ortalar */
+    }
+
+    .skills-grid { /* Yetenek kartlarını seçer */
+        grid-template-columns: repeat(3, 1fr); /* Üç sütun oluşturur */
+    }
+
+    .contact-grid { /* İletişim alanını seçer */
+        grid-template-columns: 1fr; /* Tek sütuna geçer */
+    }
+}
+
+/* TELEFON UYUMLULUĞU */
+@media (max-width: 480px) { /* Ekran 480 pikselden küçükse çalışır */
+    .navbar { /* Menü alanını seçer */
+        min-height: auto; /* Yüksekliği otomatik ayarlar */
+        padding-top: 12px; /* Üst boşluk ekler */
+        padding-bottom: 12px; /* Alt boşluk ekler */
+        flex-wrap: wrap; /* Elemanları alt satıra geçirir */
+        gap: 12px; /* Elemanlar arasına boşluk koyar */
+    }
+
+    .nav-links { /* Menü listesini seçer */
+        order: 3; /* Menü listesini sonraki satıra alır */
+        width: 100%; /* Tam genişlik verir */
+        flex-wrap: wrap; /* Menüleri alt satıra geçirir */
+    }
+
+    .nav-button { /* İletişim butonunu seçer */
+        font-size: 10px; /* Yazı boyutunu küçültür */
+    }
+
+    .about-grid { /* Hakkımda kartlarını seçer */
+        grid-template-columns: 1fr; /* Kartları alt alta dizer */
+    }
+
+    .education-card { /* Eğitim kartını seçer */
+        grid-template-columns: 1fr; /* Bilgileri alt alta dizer */
+    }
+
+    .projects-grid { /* Proje kartlarını seçer */
+        grid-template-columns: 1fr; /* Tek sütuna geçer */
+    }
+
+    .skills-grid { /* Yetenek kartlarını seçer */
+        grid-template-columns: repeat(2, 1fr); /* İki sütun oluşturur */
+    }
+
+    .form-row { /* Form satırını seçer */
+        grid-template-columns: 1fr; /* Form alanlarını alt alta dizer */
+    }
+
+    .footer { /* Alt bilgi alanını seçer */
+        flex-direction: column; /* Yazıları alt alta dizer */
+        gap: 10px; /* Yazılar arasına boşluk koyar */
+    }
+}
