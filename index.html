@@ -1,244 +1,460 @@
 
-<!DOCTYPE html> <!-- HTML5 belge türünü belirtir -->
-<html lang="tr"> <!-- Sayfanın dilini Türkçe yapar -->
-<head> <!-- Sayfa ayarlarını başlatır -->
-    <meta charset="UTF-8"> <!-- Türkçe karakterleri destekler -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mobil uyumluluk sağlar -->
-    <title>Yusuf Maden | Portfolio</title> <!-- Tarayıcı sekmesinin başlığını belirler -->
-    <link rel="stylesheet" href="kws.css"> <!-- CSS dosyasını bağlar -->
-</head> <!-- Sayfa ayarlarını bitirir -->
-<body> <!-- Görünen sayfa içeriğini başlatır -->
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yusuf Maden kişisel yazılım portfolyosu. Projelerim, yeteneklerim ve yazılım öğrenme yolculuğum.">
+    <title>Yusuf Maden | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <header class="header"> <!-- Üst menüyü oluşturur -->
-        <nav class="navbar container"> <!-- Navigasyon menüsünü oluşturur -->
-            <a href="#anasayfa" class="logo"> <!-- Logoya ana sayfa bağlantısı verir -->
-                <img src="Resimler/YM logo.jpg" alt="Yusuf Maden YM Logo"> <!-- JPG logonu ekler -->
-            </a> <!-- Logo bağlantısını bitirir -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="#anasayfa" class="logo">Yusuf<span>.</span></a>
 
-            <ul class="nav-links"> <!-- Menü listesini başlatır -->
-                <li><a href="#hakkimda">Hakkımda</a></li> <!-- Hakkımda bölümüne gider -->
-                <li><a href="#egitim">Eğitim</a></li> <!-- Eğitim bölümüne gider -->
-                <li><a href="#yetenekler">Yetenekler</a></li> <!-- Yetenekler bölümüne gider -->
-                <li><a href="#projeler">Projeler</a></li> <!-- Projeler bölümüne gider -->
-                <li><a href="#sertifikalar">Sertifikalar</a></li> <!-- Sertifikalar bölümüne gider -->
-            </ul> <!-- Menü listesini bitirir -->
+        <ul class="nav-links">
+            <li><a href="#hakkimda">Hakkımda</a></li>
+            <li><a href="#egitim">Eğitim</a></li>
+            <li><a href="#yetenekler">Yetenekler</a></li>
+            <li><a href="#projeler">Projeler</a></li>
+            <li><a href="#sertifikalar">Sertifikalar</a></li>
+        </ul>
 
-            <a href="#iletisim" class="nav-button">İletişim ↗</a> <!-- İletişim butonunu oluşturur -->
-        </nav> <!-- Navigasyon alanını bitirir -->
-    </header> <!-- Üst menüyü bitirir -->
+        <a href="#iletisim" class="nav-button">İletişim <span>↗</span></a>
+    </nav>
+</header>
 
-    <main> <!-- Ana içerik alanını başlatır -->
+<main>
 
-        <section class="hero container" id="anasayfa"> <!-- Ana sayfa bölümünü oluşturur -->
-            <div class="hero-content"> <!-- Tanıtım alanını oluşturur -->
-                <p class="eyebrow">MERHABA / PORTFOLYOMA HOŞ GELDİN</p> <!-- Küçük üst başlığı gösterir -->
-                <h1>Merhaba, Ben<br><span>Yusuf</span></h1> <!-- Ana başlığı gösterir -->
-                <p class="hero-description">11. sınıf öğrencisiyim. Yazılım geliştirmeye ilgi duyuyor, C#, SQL ve web teknolojileri alanında kendimi geliştiriyorum.</p> <!-- Kendini tanıttığın metni gösterir -->
+<section class="hero container" id="anasayfa">
 
-                <div class="hero-buttons"> <!-- Ana sayfa butonlarını kapsar -->
-                    <a href="#projeler" class="button button-primary">Projelerimi Gör ↗</a> <!-- Projelere yönlendirir -->
-                    <a href="#hakkimda" class="button button-secondary">Hakkımda</a> <!-- Hakkımda bölümüne yönlendirir -->
-                </div> <!-- Buton alanını bitirir -->
-            </div> <!-- Tanıtım alanını bitirir -->
+    <div class="hero-content">
+        <p class="eyebrow"><span class="dot"></span> MERHABA, PORTFOLYOMA HOŞ GELDİN</p>
 
-            <div class="profile-card"> <!-- Profil kartını oluşturur -->
-                <div class="profile-top"> <!-- Kartın üst bilgisini oluşturur -->
-                    <span>01 / PROFİL</span> <!-- Profil numarasını gösterir -->
-                    <span>● ONLINE</span> <!-- Durum bilgisini gösterir -->
-                </div> <!-- Üst bilgi alanını bitirir -->
+        <h1>Merhaba, Ben<br><span class="gradient-text">Yusuf Maden.</span></h1>
 
-                <div class="profile-avatar"> <!-- Profil harfini kapsar -->
-                    <span>Y</span> <!-- Y harfini gösterir -->
-                </div> <!-- Profil harfini bitirir -->
+        <p class="hero-description">
+            11. sınıf öğrencisiyim. Yazılım öğreniyor, fikirlerimi
+            küçük ama anlamlı projelere dönüştürmeye çalışıyorum.
+            Her yeni kod satırı benim için yeni bir deneyim.
+            Bu site, öğrendiklerimi ve geliştirdiğim projeleri
+            paylaşmak için hazırladığım kişisel alanım.
+        </p>
 
-                <div class="profile-bottom"> <!-- Kartın alt bilgisini oluşturur -->
-                    <span>YUSUF / DEVELOPER</span> <!-- Unvanı gösterir -->
-                    <span>TR · 2026</span> <!-- Ülke ve yılı gösterir -->
-                </div> <!-- Alt bilgi alanını bitirir -->
-            </div> <!-- Profil kartını bitirir -->
-        </section> <!-- Ana sayfa bölümünü bitirir -->
+        <div class="hero-buttons">
+            <a href="#projeler" class="button button-primary">Projelerimi keşfet <span>↗</span></a>
+            <a href="#hakkimda" class="button button-secondary">Beni tanı</a>
+        </div>
 
-        <div class="container intro-line"> <!-- Ara bilgi satırını oluşturur -->
-            <span>01. KİŞİSEL PORTFOLYO</span> <!-- Sol bilgiyi gösterir -->
-            <span>YAZILIM GELİŞTİRME</span> <!-- Sağ bilgiyi gösterir -->
-        </div> <!-- Ara bilgi satırını bitirir -->
+        <div class="hero-tags">
+            <span>11. Sınıf Öğrencisi</span>
+            <span>Yazılım Geliştirme</span>
+            <span>Yeni Fikirler</span>
+        </div>
+    </div>
 
-        <section class="section container" id="hakkimda"> <!-- Hakkımda bölümünü başlatır -->
-            <p class="eyebrow">02 / HAKKIMDA</p> <!-- Bölüm etiketini gösterir -->
-            <h2>Yusuf Maden</h2> <!-- İsim başlığını gösterir -->
+    <div class="profile-card">
+        <div class="profile-top">
+            <span>YUSUF MADEN / DEVELOPER</span>
+            <span class="online"><i></i> Öğrenmeye devam</span>
+        </div>
 
-            <div class="about-grid"> <!-- İki bilgi kartını kapsar -->
-                <article class="info-card"> <!-- Birinci bilgi kartını oluşturur -->
-                    <span class="card-icon">✳</span> <!-- Kart simgesini gösterir -->
-                    <h3>Yazılıma meraklı bir öğrenciyim.</h3> <!-- Kart başlığını gösterir -->
-                    <p>Yeni teknolojiler öğrenmeyi, problem çözmeyi ve öğrendiklerimi projelere dönüştürmeyi seviyorum.</p> <!-- Kart açıklamasını gösterir -->
-                </article> <!-- Birinci kartı bitirir -->
+        <div class="profile-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-ring ring-two"></div>
+            <span>Y</span>
+        </div>
 
-                <article class="info-card"> <!-- İkinci bilgi kartını oluşturur -->
-                    <span class="card-icon">✦</span> <!-- Kart simgesini gösterir -->
-                    <h3>İlgi alanlarım ve hedeflerim</h3> <!-- Kart başlığını gösterir -->
-                    <p>C#, SQL ve web geliştirme alanlarında ilerleyerek kendimi geliştirmeyi ve yeni projeler üretmeyi hedefliyorum.</p> <!-- Kart açıklamasını gösterir -->
-                </article> <!-- İkinci kartı bitirir -->
-            </div> <!-- Bilgi kartlarını bitirir -->
-        </section> <!-- Hakkımda bölümünü bitirir -->
+        <div class="profile-text">
+            <h3>Merak. Öğrenme. Üretme.</h3>
+            <p>Her gün daha iyi bir geliştirici olmak için çalışıyorum.</p>
+        </div>
 
-        <section class="section container" id="egitim"> <!-- Eğitim bölümünü başlatır -->
-            <p class="eyebrow">03 / EĞİTİM</p> <!-- Bölüm etiketini gösterir -->
-            <h2>Eğitim yolculuğum</h2> <!-- Eğitim başlığını gösterir -->
+        <div class="profile-bottom">
+            <span>PERSONAL PORTFOLIO</span>
+            <span>YM / 2026</span>
+        </div>
+    </div>
 
-            <div class="education-card"> <!-- Eğitim kartını oluşturur -->
-                <div> <!-- Birinci eğitim bilgisini kapsar -->
-                    <span class="small-label">01 / OKUL</span> <!-- Bilgi etiketini gösterir -->
-                    <h3>Lise eğitimi</h3> <!-- Eğitim bilgisini gösterir -->
-                    <p>Lise eğitimime devam ediyorum.</p> <!-- Eğitim açıklamasını gösterir -->
-                </div> <!-- Birinci bilgiyi bitirir -->
+</section>
 
-                <div> <!-- İkinci eğitim bilgisini kapsar -->
-                    <span class="small-label">02 / SINIF</span> <!-- Bilgi etiketini gösterir -->
-                    <h3>11. Sınıf</h3> <!-- Sınıf bilgisini gösterir -->
-                    <p>Akademik ve teknik gelişimime devam ediyorum.</p> <!-- Eğitim açıklamasını gösterir -->
-                </div> <!-- İkinci bilgiyi bitirir -->
+<div class="container intro-line">
+    <span>YUSUF MADEN / KİŞİSEL PORTFOLYO</span>
+    <span>ÖĞRENİYORUM. GELİŞTİRİYORUM. ÜRETİYORUM.</span>
+</div>
 
-                <div> <!-- Üçüncü eğitim bilgisini kapsar -->
-                    <span class="small-label">03 / HEDEF</span> <!-- Bilgi etiketini gösterir -->
-                    <h3>Gelişime devam</h3> <!-- Hedef başlığını gösterir -->
-                    <p>Yazılım alanında ilerlemeyi hedefliyorum.</p> <!-- Hedef açıklamasını gösterir -->
-                </div> <!-- Üçüncü bilgiyi bitirir -->
-            </div> <!-- Eğitim kartını bitirir -->
-        </section> <!-- Eğitim bölümünü bitirir -->
+<section class="section container" id="hakkimda">
 
-        <section class="section container" id="yetenekler"> <!-- Yetenekler bölümünü başlatır -->
-            <p class="eyebrow">04 / TEKNOLOJİLER</p> <!-- Bölüm etiketini gösterir -->
-            <h2>Kullandığım teknolojiler</h2> <!-- Bölüm başlığını gösterir -->
+    <p class="eyebrow">01 / HAKKIMDA</p>
+    <h2>Yusuf Maden<span class="title-dot">.</span></h2>
 
-            <div class="skills-grid"> <!-- Teknoloji kartlarını kapsar -->
-                <article class="skill-card"><span>CS</span><h3>C#</h3><p>Programlama</p></article> <!-- C# yeteneğini gösterir -->
-                <article class="skill-card"><span>DB</span><h3>SQL</h3><p>Veritabanı</p></article> <!-- SQL yeteneğini gösterir -->
-                <article class="skill-card"><span>HT</span><h3>HTML</h3><p>Web yapısı</p></article> <!-- HTML yeteneğini gösterir -->
-                <article class="skill-card"><span>CS</span><h3>CSS</h3><p>Web tasarımı</p></article> <!-- CSS yeteneğini gösterir -->
-                <article class="skill-card"><span>AL</span><h3>Algoritma</h3><p>Problem çözme</p></article> <!-- Algoritma yeteneğini gösterir -->
-                <article class="skill-card"><span>GT</span><h3>Git</h3><p>Versiyon kontrolü</p></article> <!-- Git yeteneğini gösterir -->
-            </div> <!-- Teknoloji kartlarını bitirir -->
-        </section> <!-- Yetenekler bölümünü bitirir -->
+    <p class="section-intro">
+        Kendimi tanımak ve yaptıklarımı paylaşmak için hazırladığım kişisel alanım.
+    </p>
 
-        <section class="section container" id="projeler"> <!-- Projeler bölümünü başlatır -->
-            <p class="eyebrow">05 / ÇALIŞMALARIM</p> <!-- Bölüm etiketini gösterir -->
-            <h2>Seçili projeler</h2> <!-- Projeler başlığını gösterir -->
-            <p class="section-description">Üzerinde çalıştığım ve geliştirdiğim projeler.</p> <!-- Proje açıklamasını gösterir -->
+    <div class="about-grid">
 
-            <div class="projects-grid"> <!-- Proje kartlarını kapsar -->
-                <article class="project-card"> <!-- Birinci proje kartını oluşturur -->
-                    <div class="project-preview green-preview"> <!-- Proje görsel alanını oluşturur -->
-                        <span>01 / PROJECT</span> <!-- Proje numarasını gösterir -->
-                        <div class="preview-lines"><i></i><i></i><i></i></div> <!-- Görsel çizgilerini oluşturur -->
-                    </div> <!-- Görsel alanını bitirir -->
-                    <div class="project-info"> <!-- Proje bilgilerini kapsar -->
-                        <h3>Öğrenci Not Takip Sistemi</h3> <!-- Proje adını gösterir -->
-                        <p>Öğrenci notlarını kaydetmek ve ortalama hesaplamak için tasarlanan uygulama.</p> <!-- Proje açıklamasını gösterir -->
-                        <span>C# · SQL</span> <!-- Kullanılan teknolojileri gösterir -->
-                    </div> <!-- Proje bilgilerini bitirir -->
-                </article> <!-- Birinci proje kartını bitirir -->
+        <article class="info-card">
+            <div class="card-top">
+                <span class="card-icon">01</span>
+                <span class="card-label">BEN KİMİM?</span>
+            </div>
 
-                <article class="project-card"> <!-- İkinci proje kartını oluşturur -->
-                    <div class="project-preview purple-preview"> <!-- Proje görsel alanını oluşturur -->
-                        <span>02 / PROJECT</span> <!-- Proje numarasını gösterir -->
-                        <div class="preview-lines"><i></i><i></i><i></i></div> <!-- Görsel çizgilerini oluşturur -->
-                    </div> <!-- Görsel alanını bitirir -->
-                    <div class="project-info"> <!-- Proje bilgilerini kapsar -->
-                        <h3>Kütüphane Otomasyonu</h3> <!-- Proje adını gösterir -->
-                        <p>Kitap kayıtlarını ve ödünç alma işlemlerini takip eden uygulama.</p> <!-- Proje açıklamasını gösterir -->
-                        <span>C# · SQL</span> <!-- Kullanılan teknolojileri gösterir -->
-                    </div> <!-- Proje bilgilerini bitirir -->
-                </article> <!-- İkinci proje kartını bitirir -->
+            <h3>Yazılıma merak duyan bir öğrenciyim.</h3>
 
-                <article class="project-card"> <!-- Üçüncü proje kartını oluşturur -->
-                    <div class="project-preview blue-preview"> <!-- Proje görsel alanını oluşturur -->
-                        <span>03 / PROJECT</span> <!-- Proje numarasını gösterir -->
-                        <div class="preview-lines"><i></i><i></i><i></i></div> <!-- Görsel çizgilerini oluşturur -->
-                    </div> <!-- Görsel alanını bitirir -->
-                    <div class="project-info"> <!-- Proje bilgilerini kapsar -->
-                        <h3>Kişisel Web Sitesi</h3> <!-- Proje adını gösterir -->
-                        <p>Kendimi ve projelerimi tanıttığım kişisel portfolyo sitesi.</p> <!-- Proje açıklamasını gösterir -->
-                        <span>HTML · CSS</span> <!-- Kullanılan teknolojileri gösterir -->
-                    </div> <!-- Proje bilgilerini bitirir -->
-                </article> <!-- Üçüncü proje kartını bitirir -->
+            <p>
+                11. sınıfta eğitimime devam ediyorum. Bilgisayarların
+                nasıl çalıştığını, uygulamaların nasıl geliştirildiğini
+                ve bir fikrin nasıl çalışan bir projeye dönüştüğünü
+                öğrenmek ilgimi çekiyor. Boş zamanlarımda yazılım
+                üzerine çalışıyor ve öğrendiklerimi deniyorum.
+            </p>
+        </article>
 
-                <article class="project-card"> <!-- Dördüncü proje kartını oluşturur -->
-                    <div class="project-preview orange-preview"> <!-- Proje görsel alanını oluşturur -->
-                        <span>04 / PROJECT</span> <!-- Proje numarasını gösterir -->
-                        <div class="preview-lines"><i></i><i></i><i></i></div> <!-- Görsel çizgilerini oluşturur -->
-                    </div> <!-- Görsel alanını bitirir -->
-                    <div class="project-info"> <!-- Proje bilgilerini kapsar -->
-                        <h3>Yapılacaklar Listesi</h3> <!-- Proje adını gösterir -->
-                        <p>Görev ekleme ve görevleri takip etme uygulaması.</p> <!-- Proje açıklamasını gösterir -->
-                        <span>C# · Algoritma</span> <!-- Kullanılan teknolojileri gösterir -->
-                    </div> <!-- Proje bilgilerini bitirir -->
-                </article> <!-- Dördüncü proje kartını bitirir -->
-            </div> <!-- Proje kartlarını bitirir -->
-        </section> <!-- Projeler bölümünü bitirir -->
+        <article class="info-card">
+            <div class="card-top">
+                <span class="card-icon purple-icon">02</span>
+                <span class="card-label">HEDEFLERİM</span>
+            </div>
 
-        <section class="section container" id="sertifikalar"> <!-- Sertifikalar bölümünü başlatır -->
-            <p class="eyebrow">06 / SERTİFİKALAR</p> <!-- Bölüm etiketini gösterir -->
-            <h2>Sertifikalarım</h2> <!-- Sertifika başlığını gösterir -->
+            <h3>Her projede yeni bir şey öğrenmek istiyorum.</h3>
 
-            <div class="certificate-card"> <!-- Sertifika kartını oluşturur -->
-                <span>▣</span> <!-- Sertifika simgesini gösterir -->
-                <div> <!-- Sertifika bilgilerini kapsar -->
-                    <h3>Sertifika adı</h3> <!-- Sertifika adını gösterir -->
-                    <p>Eğitim kurumu / Açıklama</p> <!-- Kurum bilgisini gösterir -->
-                </div> <!-- Sertifika bilgilerini bitirir -->
-                <span class="certificate-date">Tarih eklenecek</span> <!-- Tarih bilgisini gösterir -->
-            </div> <!-- Sertifika kartını bitirir -->
-        </section> <!-- Sertifikalar bölümünü bitirir -->
+            <p>
+                Amacım yazılım konusunda sağlam bir temel oluşturmak.
+                Kod yazarken karşılaştığım sorunları çözmek, yeni
+                teknolojiler öğrenmek ve zamanla daha kapsamlı
+                uygulamalar geliştirmek için çalışıyorum.
+            </p>
+        </article>
 
-        <section class="section container" id="iletisim"> <!-- İletişim bölümünü başlatır -->
-            <p class="eyebrow">07 / İLETİŞİM</p> <!-- Bölüm etiketini gösterir -->
-            <h2>Birlikte konuşalım</h2> <!-- İletişim başlığını gösterir -->
+    </div>
+</section>
 
-            <div class="contact-grid"> <!-- İletişim alanlarını kapsar -->
-                <div class="contact-info"> <!-- İletişim bilgilerini kapsar -->
-                    <p>Benimle iletişime geçmek için aşağıdaki kanalları kullanabilirsin.</p> <!-- İletişim açıklamasını gösterir -->
+<section class="section container" id="egitim">
 
-                    <div class="contact-card"> <!-- E-posta kartını oluşturur -->
-                        <span>✉</span> <!-- E-posta simgesini gösterir -->
-                        <div><h3>E-posta</h3><p>E-posta adresin</p></div> <!-- E-posta bilgisini gösterir -->
-                    </div> <!-- E-posta kartını bitirir -->
+    <p class="eyebrow">02 / EĞİTİM</p>
+    <h2>Eğitim yolculuğum<span class="title-dot">.</span></h2>
 
-                    <div class="contact-card"> <!-- GitHub kartını oluşturur -->
-                        <span>⌘</span> <!-- GitHub simgesini gösterir -->
-                        <div><h3>GitHub</h3><p>GitHub kullanıcı adın</p></div> <!-- GitHub bilgisini gösterir -->
-                    </div> <!-- GitHub kartını bitirir -->
-                </div> <!-- İletişim bilgilerini bitirir -->
+    <p class="section-intro">
+        Öğrenmeye devam ettiğim ve kendime yeni hedefler belirlediğim dönem.
+    </p>
 
-                <form class="contact-form"> <!-- İletişim formunu oluşturur -->
-                    <h3>Mesaj gönder</h3> <!-- Form başlığını gösterir -->
-                    <p>Benimle iletişime geçebilirsin.</p> <!-- Form açıklamasını gösterir -->
+    <div class="education-card">
 
-                    <div class="form-row"> <!-- İsim ve e-posta alanlarını kapsar -->
-                        <div> <!-- İsim alanını kapsar -->
-                            <label for="name">Ad Soyad</label> <!-- İsim etiketini gösterir -->
-                            <input type="text" id="name" placeholder="Adını yaz"> <!-- İsim giriş alanını oluşturur -->
-                        </div> <!-- İsim alanını bitirir -->
+        <div class="education-item">
+            <span class="small-label">01 / EĞİTİM</span>
+            <h3>Lise eğitimi</h3>
+            <p>Temel bilgilerimi geliştiriyor ve yeni konular öğreniyorum.</p>
+        </div>
 
-                        <div> <!-- E-posta alanını kapsar -->
-                            <label for="email">E-posta</label> <!-- E-posta etiketini gösterir -->
-                            <input type="email" id="email" placeholder="E-posta adresin"> <!-- E-posta giriş alanını oluşturur -->
-                        </div> <!-- E-posta alanını bitirir -->
-                    </div> <!-- Form satırını bitirir -->
+        <div class="education-item">
+            <span class="small-label blue-label">02 / SINIF</span>
+            <h3>11. Sınıf</h3>
+            <p>Okul derslerime ve yazılım alanındaki gelişimime odaklanıyorum.</p>
+        </div>
 
-                    <label for="message">Mesaj</label> <!-- Mesaj etiketini gösterir -->
-                    <textarea id="message" rows="5" placeholder="Mesajını yaz..."></textarea> <!-- Mesaj giriş alanını oluşturur -->
-                    <button type="submit" class="button button-primary">Gönder ↗</button> <!-- Gönder butonunu oluşturur -->
-                </form> <!-- İletişim formunu bitirir -->
-            </div> <!-- İletişim alanlarını bitirir -->
-        </section> <!-- İletişim bölümünü bitirir -->
+        <div class="education-item">
+            <span class="small-label purple-label">03 / HEDEF</span>
+            <h3>Kendimi geliştirmek</h3>
+            <p>Öğrendiklerimi uygulayarak daha iyi projeler üretmek istiyorum.</p>
+        </div>
 
-    </main> <!-- Ana içerik alanını bitirir -->
+    </div>
+</section>
 
-    <footer class="footer container"> <!-- Alt bilgi alanını oluşturur -->
-        <span>YUSUF. / PERSONAL PORTFOLIO</span> <!-- Site adını gösterir -->
-        <span>© 2026 YUSUF · TÜM HAKLARI SAKLIDIR</span> <!-- Telif bilgisini gösterir -->
-    </footer> <!-- Alt bilgi alanını bitirir -->
+<section class="section container" id="yetenekler">
 
-</body> <!-- Sayfa gövdesini bitirir -->
-</html> <!-- HTML belgesini bitirir -->
+    <p class="eyebrow">03 / TEKNOLOJİLER</p>
+    <h2>Kullandığım teknolojiler<span class="title-dot">.</span></h2>
+
+    <p class="section-intro">
+        Üzerinde çalıştığım ve geliştirmeye devam ettiğim teknik beceriler.
+    </p>
+
+    <div class="skills-grid">
+
+        <article class="skill-card">
+            <span class="skill-icon green-icon">C#</span>
+            <h3>C#</h3>
+            <p>Programlama</p>
+            <div class="skill-line"><span></span></div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-icon blue-icon">SQL</span>
+            <h3>SQL</h3>
+            <p>Veritabanı</p>
+            <div class="skill-line blue-line"><span></span></div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-icon orange-icon">HTML</span>
+            <h3>HTML</h3>
+            <p>Web geliştirme</p>
+            <div class="skill-line orange-line"><span></span></div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-icon purple-icon">CSS</span>
+            <h3>CSS</h3>
+            <p>Web tasarımı</p>
+            <div class="skill-line purple-line"><span></span></div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-icon pink-icon">ALG</span>
+            <h3>Algoritma</h3>
+            <p>Problem çözme</p>
+            <div class="skill-line pink-line"><span></span></div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-icon blue-icon">GIT</span>
+            <h3>Git</h3>
+            <p>Versiyon kontrolü</p>
+            <div class="skill-line blue-line"><span></span></div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-icon green-icon">GH</span>
+            <h3>GitHub</h3>
+            <p>Proje paylaşımı</p>
+            <div class="skill-line"><span></span></div>
+        </article>
+
+    </div>
+</section>
+
+<section class="section container" id="projeler">
+
+    <p class="eyebrow">04 / PROJELERİM</p>
+    <h2>Üzerinde çalıştığım projeler<span class="title-dot">.</span></h2>
+
+    <p class="section-intro">
+        Öğrendiklerimi uygulamak, yeni şeyler denemek ve kendimi geliştirmek için
+        hazırladığım proje fikirleri ve uygulamalar.
+    </p>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+            <div class="project-preview green-preview">
+                <div class="preview-header">
+                    <span>NOT TAKİP SİSTEMİ</span>
+                    <span>01 / APP</span>
+                </div>
+
+                <div class="preview-window">
+                    <p>Öğrenci Not Paneli</p>
+                    <div class="progress-line"><i></i></div>
+                    <div class="progress-line"><i></i></div>
+                    <div class="progress-line"><i></i></div>
+                    <div class="preview-bottom">DERS TAKİBİ / NOTLAR</div>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-number">PROJE 01</span>
+                <h3>Öğrenci Not Takip Sistemi</h3>
+                <p>
+                    Öğrencilerin ders notlarını düzenli şekilde takip
+                    edebilmesi için tasarladığım uygulama. Notları
+                    kaydetme, listeleme ve ders bazında düzenleme
+                    işlemlerine odaklanıyor.
+                </p>
+                <div class="project-tags"><span>C#</span><span>SQL</span></div>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-preview purple-preview">
+                <div class="preview-header">
+                    <span>KÜTÜPHANE OTOMASYONU</span>
+                    <span>02 / APP</span>
+                </div>
+
+                <div class="preview-window">
+                    <p>Kitap Kataloğu</p>
+                    <div class="book-row">Kitap Listesi <span>↗</span></div>
+                    <div class="book-row">Kitap Arama <span>↗</span></div>
+                    <div class="book-row">Ödünç İşlemleri <span>↗</span></div>
+                    <div class="preview-bottom">KİTAP YÖNETİMİ / KATALOG</div>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-number purple-label">PROJE 02</span>
+                <h3>Kütüphane Otomasyonu</h3>
+                <p>
+                    Kitapların kaydedildiği, arandığı ve ödünç alma
+                    işlemlerinin takip edildiği bir otomasyon sistemi.
+                    Veritabanı mantığını geliştirmek için tasarladığım proje.
+                </p>
+                <div class="project-tags purple-tags"><span>C#</span><span>SQL</span></div>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-preview blue-preview">
+                <div class="preview-header">
+                    <span>PERSONAL WEBSITE</span>
+                    <span>03 / WEB</span>
+                </div>
+
+                <div class="preview-window website-window">
+                    <p>YUSUF.</p>
+                    <h4>Merhaba, Ben Yusuf</h4>
+                    <span>PERSONAL PORTFOLIO</span>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-number blue-label">PROJE 03</span>
+                <h3>Kişisel Web Sitem</h3>
+                <p>
+                    Kendimi, yeteneklerimi ve projelerimi paylaşmak
+                    için hazırladığım kişisel portfolyo sitesi.
+                    Tasarımını Figma üzerinde hazırlayıp HTML ve CSS ile geliştiriyorum.
+                </p>
+                <div class="project-tags blue-tags"><span>HTML</span><span>CSS</span></div>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-preview orange-preview">
+                <div class="preview-header">
+                    <span>GÜNLÜK GÖREVLER</span>
+                    <span>04 / APP</span>
+                </div>
+
+                <div class="preview-window task-window">
+                    <p>Yapılacaklar Listesi</p>
+                    <div class="task-row">✓ Ders çalışmak</div>
+                    <div class="task-row">✓ Projeye devam etmek</div>
+                    <div class="task-row">○ Yeni konu öğrenmek</div>
+                    <div class="preview-bottom">GÖREV TAKİBİ / PLANLAMA</div>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-number orange-label">PROJE 04</span>
+                <h3>Yapılacaklar Listesi</h3>
+                <p>
+                    Günlük görevleri kaydetmek ve tamamlanan işleri
+                    takip etmek için tasarladığım görev yönetim
+                    uygulaması. Düzenli çalışma alışkanlığı kazanmayı amaçlıyor.
+                </p>
+                <div class="project-tags orange-tags"><span>C#</span><span>Algoritma</span></div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="section container" id="sertifikalar">
+
+    <p class="eyebrow">05 / SERTİFİKALAR</p>
+    <h2>Sertifikalarım<span class="title-dot">.</span></h2>
+
+    <p class="section-intro">
+        Katıldığım eğitimler ve kazandığım belgeler.
+    </p>
+
+    <div class="certificate-card">
+        <div class="certificate-icon">✦</div>
+
+        <div class="certificate-info">
+            <h3>Yeni bilgiler öğrenmeye devam ediyorum.</h3>
+            <p>
+                Yazılım alanında öğrendiklerimi geliştirmek ve yeni
+                eğitimlerle bilgilerimi artırmak istiyorum.
+                Kazandığım sertifikaları burada paylaşacağım.
+            </p>
+        </div>
+
+        <span class="certificate-status">GELİŞİM SÜRECİNDE</span>
+    </div>
+
+</section>
+
+<section class="section container" id="iletisim">
+
+    <p class="eyebrow">06 / İLETİŞİM</p>
+    <h2>Birlikte konuşalım<span class="title-dot">.</span></h2>
+
+    <p class="section-intro">
+        Projelerim hakkında konuşmak, fikir paylaşmak veya benimle
+        iletişime geçmek istersen aşağıdaki alanı kullanabilirsin.
+    </p>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+
+            <div class="contact-card">
+                <span class="contact-icon">✉</span>
+                <div>
+                    <h3>E-posta</h3>
+                    <p>Benimle e-posta üzerinden iletişime geçebilirsin.</p>
+                    <a href="mailto:mailadresin@example.com">E-posta gönder ↗</a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <span class="contact-icon">GH</span>
+                <div>
+                    <h3>GitHub</h3>
+                    <p>Projelerimi ve kodlarımı inceleyebilirsin.</p>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub profilim ↗</a>
+                </div>
+            </div>
+
+        </div>
+
+        <form class="contact-form" action="mailto:mailadresin@example.com" method="post" enctype="text/plain">
+
+            <h3>Mesaj gönder</h3>
+            <p>Bir mesaj bırak, iletişimde kalalım.</p>
+
+            <div class="form-row">
+                <div>
+                    <label for="name">Ad Soyad</label>
+                    <input type="text" id="name" name="Ad Soyad" placeholder="Adını yaz" required>
+                </div>
+
+                <div>
+                    <label for="email">E-posta</label>
+                    <input type="email" id="email" name="E-posta" placeholder="E-posta adresin" required>
+                </div>
+            </div>
+
+            <label for="subject">Konu</label>
+            <input type="text" id="subject" name="Konu" placeholder="Mesajının konusu" required>
+
+            <label for="message">Mesaj</label>
+            <textarea id="message" name="Mesaj" rows="5" placeholder="Mesajını buraya yaz..." required></textarea>
+
+            <button type="submit" class="button button-primary">Mesaj gönder ↗</button>
+
+        </form>
+
+    </div>
+</section>
+
+</main>
+
+<footer class="footer container">
+    <div>
+        <span class="footer-logo">Yusuf<span>.</span></span>
+        <span class="footer-description">Kişisel Portfolyo</span>
+    </div>
+
+    <p>Öğrenmeye, geliştirmeye ve üretmeye devam ediyorum.</p>
+
+    <a href="#anasayfa">Başa dön ↑</a>
+</footer>
+
+</body>
+</html>
